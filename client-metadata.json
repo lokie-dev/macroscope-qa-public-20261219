@@ -1,0 +1,16 @@
+{
+  "client_id": "https://lokie-dev.github.io/macroscope-qa-public-20261219/client-metadata.json",
+  "client_name": "dmayang999a research client",
+  "redirect_uris": [
+    "http://127.0.0.1/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "application_type": "native",
+  "token_endpoint_auth_method": "none"
+}
